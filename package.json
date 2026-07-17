@@ -6,9 +6,19 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "ingest": "NODE_OPTIONS=--max-http-header-size=65536 tsx scripts/ingest.ts",
+    "test-query": "tsx scripts/test-query.ts",
+    "chromadb": "npx chroma run --host localhost --port 8000 --path ./chroma-data"
   },
   "dependencies": {
+    "@chroma-core/default-embed": "^0.1.9",
+    "@chroma-core/openai": "^0.1.10",
+    "@langchain/textsplitters": "^1.0.1",
+    "cheerio": "^1.2.0",
+    "chroma": "^0.0.1",
+    "chromadb": "^3.5.0",
+    "dotenv": "^17.4.2",
     "next": "16.2.10",
     "react": "19.2.4",
     "react-dom": "19.2.4"
@@ -21,6 +31,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.10",
     "tailwindcss": "^4",
+    "tsx": "^4.23.1",
     "typescript": "^5"
   }
 }

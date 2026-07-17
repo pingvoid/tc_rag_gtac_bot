@@ -20,6 +20,9 @@
 # production
 /build
 
+# chroma folder
+/chroma-data
+
 # misc
 .DS_Store
 *.pem
