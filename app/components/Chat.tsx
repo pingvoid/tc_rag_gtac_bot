@@ -1,6 +1,6 @@
 "use client"
 
-function AGBBotChat() {
+function Chat() {
   return (
     <div className="flex flex-col flex-1 min-h-0">
        Chat
@@ -8,4 +8,4 @@ function AGBBotChat() {
   )
 }
 
-export default AGBBotChat
+export default Chat

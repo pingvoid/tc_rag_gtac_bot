@@ -1,12 +1,12 @@
-type AGBBotHeaderProps = {
+type HeaderProps = {
   heading: string;
   claim: string;
 }
 
-function AGBBotHeader({
+function PageHeader({
   heading,
   claim
-}: AGBBotHeaderProps) {
+}: HeaderProps) {
   return (
     <header className="border-b border-zinc-200 bg-white/70 backdrop-blur dark:border-zinc-900 dark:bg-zinc-950/80">
         <div className="flex items-center relative w-full">
@@ -23,4 +23,4 @@ function AGBBotHeader({
   )
 }
 
-export default AGBBotHeader;
+export default PageHeader;

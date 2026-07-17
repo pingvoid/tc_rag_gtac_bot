@@ -1,7 +1,7 @@
 type AGBBotFooterProps = {
   footerText: string;
 }
-function AGBBotFooter({footerText}: AGBBotFooterProps) {
+function PageFooter({footerText}: AGBBotFooterProps) {
   return (
     <footer className="bg-gray-200 text-black">
       {footerText}
@@ -9,4 +9,4 @@ function AGBBotFooter({footerText}: AGBBotFooterProps) {
   )
 }
 
-export default AGBBotFooter
+export default PageFooter
