@@ -61,7 +61,7 @@ The chatbot does not provide legal advice. Answers relating to terms and conditi
 
 ### User Interface
 
-`app/page.tsx` renders the `VBChat` client component, including:
+`app/page.tsx` renders the `Chat` client component, including:
 
 - Chat input and message history
 - Streaming assistant output
