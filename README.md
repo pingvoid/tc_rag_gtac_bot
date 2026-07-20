@@ -131,7 +131,7 @@ Create a `.env.local` file for the Next.js application and, where necessary, a `
 OPENAI_API_KEY=sk-...
 
 # Optional collection-name override
-AGB_COLLECTION_NAME=VAILLANT_AGBS
+AGB_COLLECTION_NAME=COLLECTION_NAME_AGBS
 
 # Optional ChromaDB configuration
 # CHROMA_API_IMPL=rest
